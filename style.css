@@ -1,0 +1,764 @@
+@import url('https://fonts.cdnfonts.com/css/golos-text');
+
+.noselect {
+    -webkit-user-select: none;
+    /* Chrome/Safari */
+    -moz-user-select: none;
+    /* Firefox */
+    -ms-user-select: none;
+    /* IE/Edge */
+    user-select: none;
+    /* Стандартный синтаксис */
+}
+
+body {
+    margin: 0 auto;
+    background-color: white;
+}
+
+* {
+    font-family: 'Golos Text', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav {
+    border: 0 solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0.3vw 3vw #00000025;
+    width: 100%;
+}
+
+.navmenu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 95%;
+    height: 4vw;
+    box-sizing: border-box;
+    max-width: 1470px;
+}
+
+.logo {
+    width: 8vw;
+    border: 0px solid rgb(250, 5, 5);
+}
+
+.navmenu ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    gap: 2vw;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.navmenu ul a {
+    text-decoration: none;
+    color: black;
+}
+
+.navmenu li {
+    font-size: 1vw;
+    text-wrap: nowrap;
+    transition: all 0.5s ease;
+}
+
+.navmenu a:hover li {
+    color: #077591;
+}
+
+.phone {
+    width: 2.4vw;
+    cursor: pointer;
+}
+
+.phonebox {
+    display: flex;
+    align-items: center;
+}
+
+.phonebox a {
+    text-decoration: none;
+    color: black;
+    margin-left: 0.7vw;
+    font-size: 1vw;
+}
+
+.phonebox:hover .linkphone {
+    color: #ffffff;
+    height: 3.5vw;
+}
+
+.phonebox:hover .link2 {
+    opacity: 1;
+    font-size: 1.1vw !important;
+}
+
+.phonebox:hover .link1 {
+    font-size: 1.1vw;
+}
+
+.phonebox:hover .arr {
+    opacity: 0;
+}
+
+.linkphone {
+    transition: all 2.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.link2 {
+    opacity: 0;
+    font-size: 0vw !important;
+    transition: all 0.6s ease;
+}
+
+.namepage {
+    width: 20vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F0F0F0;
+    border-radius: 0.3vw;
+    padding: 0.7vw;
+    font-size: 0.8vw;
+}
+
+.arr {
+    height: 1vw;
+    transition: all 0.5s ease;
+}
+.registerboxmain{
+    border: 1px solid red;
+    width: 100%;
+    margin-top: 5vw;
+}
+.regbox{
+    margin: 0 auto;
+    border: 1px solid black;
+    width: 25%;
+    background-color: #F0F0F0;
+    border-radius: 15px;
+}
+.regbox form{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1vw;
+}
+form input{
+    width: 50%;
+    padding: 1vw;
+    border-radius:8px;
+    margin-top: 1vw;
+}
+form button{
+    width: 59%;
+    margin-top: 1vw;
+    font-size: 1vw;
+    padding: 1vw;
+    background-color: #077591;
+    color: white;
+    border:0;
+    border-radius: 10px;
+    cursor: pointer;
+}
+form p{
+    font-size: 1vw;
+    color: #2f05e7;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+footer {
+    display: flex;
+    margin: 0 auto;
+    padding-top: 2%;
+    background-color: #1B1B1B;
+    width: 100%;
+    margin-top: 20%;
+    flex-wrap: wrap;
+}
+
+.footer-info {
+    display: flex;
+    width: 95%;
+    max-width: 1470px;
+    margin: 0 auto;
+    border: 0px solid red;
+    padding-bottom: 3%;
+}
+
+.footer-textinfo {
+    border: 0 solid rgb(51, 255, 0);
+    color: #999999;
+    font-size: 1.3vw;
+    width: 40%;
+}
+
+.footer-artprojbox {
+    border: 0 solid rgb(51, 255, 0);
+    color: #999999;
+    font-size: 1.3vw;
+    width: 40%;
+}
+
+.foot-text {
+    color: white;
+}
+
+.on {
+    color: #999999;
+}
+
+.serv {
+    width: 60%;
+}
+
+.footer-textinfo ul {
+    font-size: 0.8vw;
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.footer-textinfo a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-textinfo li {
+    padding-top: 0.7vw;
+}
+
+.footer-textinfo li a {
+    text-decoration: none;
+    color: #999999;
+}
+
+.footer-contact {
+    border: 0 solid rgb(51, 255, 0);
+    width: 60%;
+}
+
+.artandproj {
+    font-size: 1.3vw;
+    color: white;
+    font-weight: 300;
+    margin-top: 1.3vw;
+}
+
+.artandproj a {
+    text-decoration: none;
+    color: white;
+}
+
+.footphonebox {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 1vw;
+    margin-top: 1.2vw;
+}
+
+.iconph {
+    border: 0 solid red;
+    width: 1.1vw;
+    height: 1.1vw;
+    padding-right: 0.6vw;
+}
+
+.iconem {
+    border: 0 solid red;
+    margin: 0 auto;
+    padding-right: 0.6vw;
+}
+
+.footphonebox span {
+    width: 100%;
+    border: 0 solid red;
+    font-size: 1.1vw;
+    font-weight: 300;
+}
+
+.emailbox {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 1.1vw;
+    margin-top: 1.3vw;
+    font-weight: 300;
+}
+
+.mapmarkbox {
+    display: flex;
+    align-items: flex-start;
+    color: white;
+    font-size: 0.9vw;
+    margin-top: 1.2vw;
+    font-weight: 300;
+    line-height: 1vw;
+}
+
+.socialbox {
+    margin-top: 1.2vw;
+    border: 0 solid red;
+    display: flex;
+    height: 2.5vw;
+    gap: 3%;
+}
+
+.social {
+    background-color: #474747;
+    width: 13%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.3vw;
+}
+
+.social a {
+    width: 100%;
+    height: 100%;
+}
+
+.a1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.vk,
+.tg,
+.wp {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.5;
+    transition: all 0.5s ease;
+}
+
+.vk {
+    width: 100%;
+    height: 100%;
+    background-image: url(image/vk.png);
+}
+
+.tg {
+    margin: 0 auto;
+    width: 80%;
+    height: 80%;
+    background-image: url(image/tg.png);
+}
+
+.wp {
+    margin: 0 auto;
+    width: 80%;
+    height: 80%;
+    background-image: url(image/wp.png);
+}
+
+.social a:hover .vk,
+.social a:hover .tg,
+.social a:hover .wp {
+    opacity: 1;
+}
+
+.social img {
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+}
+
+.footer-license {
+    border-top: 0.1px solid rgba(155, 155, 155, 0.363);
+    width: 92%;
+    margin: 0 auto;
+    max-width: 1470px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4% 0 4% 0;
+}
+
+.copyright {
+    color: #999999;
+    font-size: 0.9vw;
+}
+
+.alicense {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.9vw;
+    line-height: 1.4vw;
+}
+
+.alicense a {
+    color: #999999;
+    text-decoration: none;
+    margin-left: 1vw;
+}
+
+.footer-svg {
+    border: 0 solid red;
+    display: flex;
+    display: flex-end;
+    align-items: center;
+}
+
+.cashcolor {
+    display: none;
+}
+
+.footer-svg img {
+    padding-left: 1vw;
+    width: 1.7vw;
+    height: 1.5vw;
+    border: 0 solid red;
+}
+
+.footer-textinfo a:hover {
+    color: white;
+}
+
+.phonefoot a {
+    color: white;
+    text-decoration: none;
+}
+
+.email a {
+    color: white;
+    text-decoration: none;
+}
+
+.phonefoot a:hover,
+.email a:hover {
+    color: #999999;
+}
+
+.foot-text a:hover {
+    color: #999999;
+}
+
+.artandproj a:hover {
+    color: #999999;
+}
+
+.alicense a:hover {
+    color: white;
+}
+
+.cash:hover {
+    content: url(image/cash.svg);
+}
+
+.master:hover {
+    content: url(image/master.svg);
+}
+
+.visa:hover {
+    content: url(image/visa.svg);
+}
+
+.sber:hover {
+    content: url(image/sber.svg);
+}
+
+.alpha:hover {
+    content: url(image/alpha.svg);
+}
+
+.mir:hover {
+    content: url(image/mir.svg);
+}
+
+.ymoney:hover {
+    content: url(image/ymoney.svg);
+}
+
+.x:hover {
+    content: url(image/x.svg);
+}
+
+.tbank:hover {
+    content: url(image/tbank.svg);
+}
+
+@media (max-width: 1680px) {
+    .footer-svg {
+        margin-right: 2.6vw;
+    }
+}
+
+@media (max-width: 1500px) {
+    .navmenu li {
+        font-size: 1.3vw;
+    }
+
+    .modalform {
+        width: 35vw;
+        height: 44vw;
+    }
+
+    .modalform p {
+        font-size: 1.5vw;
+    }
+
+    .modalform input {
+        font-size: 1.5vw;
+    }
+    .modalform button {
+        font-size: 1.5vw;
+        width: 86%;
+    }
+  
+    .arr {
+        height: 1.3vw;
+    }
+
+    .phonebox a {
+        font-size: 1.2vw;
+    }
+
+    .namepage {
+        width: auto;
+        white-space: nowrap;
+        font-size: 1vw;
+    }
+
+    .phonebox:hover .link2 {
+        font-size: 1.2vw !important;
+    }
+
+    .phonebox:hover .link1 {
+        font-size: 1.2vw;
+    }
+
+}
+
+@media (max-width: 1598px) {
+    .footer-info {
+        width: 92%;
+    }
+
+    .footer-svg {
+        margin-right: 3.7vw;
+    }
+}
+
+@media (max-width: 1000px) {
+    .logo {
+        width: 13vw;
+    }
+
+    .navmenu li {
+        font-size: 2vw;
+    }
+
+
+    .navmenu {
+        padding-left: 0;
+    }
+
+    .modalform {
+        width: 45vw;
+        height: 53vw;
+    }
+
+    .modalform p {
+        font-size: 2vw;
+    }
+
+    .modalform input {
+        font-size: 2vw;
+    }
+    .modalform button {
+        font-size: 2vw;
+        width: 85%;
+    }
+
+    .navmenu {
+        justify-content: space-around;
+        align-items: center;
+        height: 12vw;
+    }
+
+    .arr {
+        height: 2vw;
+    }
+
+    .phonebox a {
+        font-size: 1.7vw;
+    }
+
+    .phonebox:hover .link2 {
+        font-size: 1.7vw !important;
+    }
+
+    .phone {
+        width: 3vw;
+    }
+
+    .phonebox:hover .link1 {
+        font-size: 1.7vw;
+    }
+
+    .namepage {
+        display: none;
+    }
+
+    .footer-info {
+        width: 88%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .footer-textinfo {
+        width: 30%;
+        font-size: 2vw;
+    }
+
+    .footer-textinfo ul {
+        font-size: 1.5vw;
+    }
+
+    .footer-textinfo li {
+        width: 100%;
+        margin-top: 1.6vw;
+        line-height: 2.3vw;
+    }
+
+    .footer-artprojbox {
+        width: 30%;
+        font-size: 2vw;
+        margin-bottom: 9.8vw;
+
+    }
+
+    .mapmarkbox {
+        line-height: 1.8vw;
+    }
+
+    .email {
+        font-size: 1.8vw;
+    }
+
+    .mapmark {
+        font-size: 1.8vw;
+    }
+
+    .phonefoot {
+        font-size: 2vw !important;
+    }
+
+    .iconph {
+        width: 15px !important;
+        height: 15px !important;
+    }
+
+    .socialbox {
+        height: auto;
+        margin-top: 3vw;
+    }
+
+    .social {
+        width: 5vw;
+        height: 5vw;
+    }
+
+    .copyright {
+        font-size: 1.3vw;
+    }
+
+    .alicense {
+        font-size: 1.3vw;
+        line-height: 2.3vw;
+    }
+
+    .footer-svg img {
+        width: 1.8vw;
+        height: 1.8vw;
+    }
+}
+
+@media (max-width: 750px) {
+    .logo {
+        width: 13vw;
+    }
+
+    .navmenu li {
+        font-size: 2.3vw;
+    }
+
+    .navmenu {
+        justify-content: space-around;
+        align-items: center;
+        height: 12vw;
+    }
+
+    .arr {
+        height: 3vw;
+    }
+
+    .phonebox a {
+        font-size: 2.4vw;
+    }
+
+    .phonebox:hover .link2 {
+        font-size: 2.4vw !important;
+    }
+
+    .phone {
+        width: 4vw;
+    }
+
+    .modalform {
+        width: 55vw;
+        height: 68vw;
+    }
+
+    .modalform p {
+        font-size: 3vw;
+    }
+
+    .modalform input {
+        font-size: 3vw;
+    }
+    .modalform button {
+        font-size: 3vw;
+    }
+
+    .iconph {
+        width: 15px !important;
+        height: 10px !important;
+    }
+
+    .phonebox:hover .link1 {
+        font-size: 2.4vw;
+    }
+
+    .namepage {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .iconph {
+        width: 8px !important;
+        height: 8px !important;
+    }
+}
